@@ -34,7 +34,7 @@ ngrok http 5000
 | 2c | `2c_local_ip_access.png` | App opened through the local IP http://192.168.1.22:5000 |
 | 3 | `3_ngrok_public_url_home.png` | Homepage through the ngrok public URL |
 | 3b | `3b_ngrok_public_url_about.png` | `/about` through the ngrok public URL |
-| 4 | `4_ngrok_active_tunnel.png` *(to be added)* | ngrok terminal showing the active tunnel |
+| 4 | `4_ngrok_active_tunnel.png` | ngrok terminal showing the active tunnel |
 | 4b | `4b_ngrok_web_inspector.png` | ngrok web inspector (127.0.0.1:4040): tunnel online, requests served |
 | 6a | `6a_public_url_app_stopped_502.png` | Public URL with the Flask app stopped: ERR_NGROK_8012 / 502 |
 | 6b | `6b_public_url_app_restarted.png` | Public URL works again after restarting the app |
